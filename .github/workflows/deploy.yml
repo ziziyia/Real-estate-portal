@@ -28,11 +28,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # If your repo is a *project* site (https://<user>.github.io/<repo>/),
-      # uncomment the line below and set the repo name. Personal user sites
-      # (https://<user>.github.io/) should leave it commented.
-      # - name: Set base path for project site
-      #   run: echo "NEXT_PUBLIC_BASE_PATH=/REPO_NAME_HERE" >> $GITHUB_ENV
+      # This is a project site (https://ziziyia.github.io/Real-estate-portal/),
+      # so the base path must match the repo name for assets and routing to work.
+      - name: Set base path for project site
+        run: echo "NEXT_PUBLIC_BASE_PATH=/Real-estate-portal" >> $GITHUB_ENV
 
       - name: Build static export
         run: npx next build
