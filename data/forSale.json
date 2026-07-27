@@ -1,0 +1,118 @@
+{
+  "forSale": [
+    {
+      "id": "fs-001",
+      "type": "Condo",
+      "name": "The Sail @ Marina Bay",
+      "address": "2 Marina Boulevard",
+      "district": 1,
+      "price": 3280000,
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1184,
+      "psf": 2770,
+      "tenure": "99-year Leasehold",
+      "images": [
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900&q=80",
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&q=80",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=900&q=80"
+      ],
+      "description": "Panoramic marina views, high floor, furnished. Walk to Raffles Place MRT."
+    },
+    {
+      "id": "fs-002",
+      "type": "Landed",
+      "name": "Bukit Timah Good Class Bungalow",
+      "address": "Jalan Kampong Chantek",
+      "district": 21,
+      "price": 14500000,
+      "beds": 6,
+      "baths": 7,
+      "sqft": 8500,
+      "psf": 1706,
+      "tenure": "Freehold",
+      "images": [
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=900&q=80",
+        "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=900&q=80",
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80"
+      ],
+      "description": "Rare GCB in prestigious Bukit Timah enclave. Pool, lift, basement parking for 4."
+    },
+    {
+      "id": "fs-003",
+      "type": "HDB",
+      "name": "Tiong Bahru 4-Room HDB",
+      "address": "34B Eng Hoon Street",
+      "district": 3,
+      "price": 868000,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 990,
+      "psf": 877,
+      "tenure": "99-year Leasehold",
+      "images": [
+        "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?w=900&q=80",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=900&q=80",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900&q=80"
+      ],
+      "description": "High-floor unit in mature estate, walk to Tiong Bahru MRT and market."
+    },
+    {
+      "id": "fs-004",
+      "type": "Condo",
+      "name": "Reflection at Keppel Bay",
+      "address": "31 Keppel Bay View",
+      "district": 4,
+      "price": 2680000,
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1313,
+      "psf": 2041,
+      "tenure": "99-year Leasehold",
+      "images": [
+        "https://images.unsplash.com/photo-1494526585095-c41746248156?w=900&q=80",
+        "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=900&q=80",
+        "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=900&q=80"
+      ],
+      "description": "Iconic waterfront living by Keppel Bay, full condo facilities."
+    },
+    {
+      "id": "fs-005",
+      "type": "EC",
+      "name": "Treasure Crest",
+      "address": "Anchorvale Crescent",
+      "district": 19,
+      "price": 1188000,
+      "beds": 4,
+      "baths": 3,
+      "sqft": 1238,
+      "psf": 960,
+      "tenure": "99-year Leasehold",
+      "images": [
+        "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=900&q=80",
+        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&q=80",
+        "https://images.unsplash.com/photo-1448630360428-65456885c650?w=900&q=80"
+      ],
+      "description": "Spacious EC at Sengkang, eligible for private resale after MOP."
+    },
+    {
+      "id": "fs-006",
+      "type": "Condo",
+      "name": "Riviere",
+      "address": "1 Jiak Kim Street",
+      "district": 3,
+      "price": 4250000,
+      "beds": 4,
+      "baths": 4,
+      "sqft": 1884,
+      "psf": 2256,
+      "tenure": "99-year Leasehold",
+      "images": [
+        "https://images.unsplash.com/photo-1486325212027-8081e485255e?w=900&q=80",
+        "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=900&q=80",
+        "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=900&q=80"
+      ],
+      "description": "Premium riverfront address by Great World MRT, developer Frasers."
+    }
+  ]
+}

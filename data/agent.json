@@ -1,0 +1,52 @@
+{
+  "agent": {
+    "name": "Adrian Tan",
+    "title": "Senior Real Estate Consultant",
+    "agency": "PropNex Realty",
+    "cea": "R061234A",
+    "experience": 11,
+    "closedDeals": 482,
+    "rating": 4.9,
+    "reviewCount": 217,
+    "tagline": "Data-driven, client-first advice for Singapore property decisions.",
+    "bio": "Eleven years across HDB resale, private resale and new launches. I treat every transaction like it's my own money — clear numbers, no pressure, full transparency from viewing to keys collection. Specialties include district 9–15 condens, new launch ballot strategy, and upgraders navigating ABSD.",
+    "stats": [
+      { "label": "Years in industry", "value": "11" },
+      { "label": "Closed transactions", "value": "482" },
+      { "label": "Verified reviews", "value": "217" },
+      { "label": "Repeat / referral clients", "value": "68%" }
+    ],
+    "values": [
+      { "title": "Numbers before narratives", "desc": "Every recommendation backed by recent transactions, ABSD math, and realistic ROI." },
+      { "title": "Full transparency", "desc": "Full commission disclosure, no hidden rebates, written in plain English." },
+      { "title": "Long-term relationships", "desc": "68% of my business comes from past clients and their families." }
+    ],
+    "videoEmbed": "https://www.youtube.com/embed/dQw4w9WgXcQ"
+  },
+  "testimonials": [
+    {
+      "name": "Michelle & Joel Ng",
+      "role": "HDB upgraders — landed in District 15",
+      "rating": 5,
+      "quote": "Adrian walked us through the ABSD numbers with so much clarity we saved weeks. He flagged a sewer issue at our second viewing we completely missed."
+    },
+    {
+      "name": "Rajesh Sundaram",
+      "role": "Investor — bought 2 new launch units",
+      "rating": 5,
+      "quote": "Sharp on balloting strategy and developer price negotiation. Got 2 of my units at a better stack and price than I expected."
+    },
+    {
+      "name": "Cheryl Lim",
+      "role": "First-time buyer — OCR condo",
+      "rating": 5,
+      "quote": "Patient, never pushy, and quick to reply at night. I closed on my first place in 6 weeks. Couldn't recommend more."
+    },
+    {
+      "name": "Marcus Tay",
+      "role": "SELLER — District 9 condo",
+      "rating": 5,
+      "quote": "Sold above my asking in 3 weeks. Adrian's pricing analysis was spot on and his photographer was excellent."
+    }
+  ]
+}
